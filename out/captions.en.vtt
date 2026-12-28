@@ -1,0 +1,93 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:02.405
+Deck boolean rules.
+
+2
+00:00:02.405 --> 00:00:07.304
+A rule deck can say: this via must be in M1 and not in M2.
+
+3
+00:00:07.600 --> 00:00:12.976
+A rule deck is a list of checks: width, space, enclosure and boolean.
+
+4
+00:00:14.000 --> 00:00:17.744
+This deck has eight rules, and only one is the boolean rule.
+
+5
+00:00:19.600 --> 00:00:24.736
+The rule is and not: a via in M1 must not overlap M2.
+
+6
+00:00:25.600 --> 00:00:29.080
+Keep the via over M1, then remove M2.
+
+7
+00:00:30.600 --> 00:00:32.287
+Here is the layout.
+
+8
+00:00:32.287 --> 00:00:36.550
+M1 shapes A, B and D, one M2 shape C, and via V.
+
+9
+00:00:36.800 --> 00:00:38.498
+V sits inside A.
+
+10
+00:00:38.498 --> 00:00:40.832
+It does not overlap C.
+
+11
+00:00:42.600 --> 00:00:44.032
+Run the checker.
+
+12
+00:00:44.032 --> 00:00:48.150
+V overlaps M1 and misses M2, so it is one hit.
+
+13
+00:00:48.400 --> 00:00:51.736
+Count equals one, and the hit shape is V.
+
+14
+00:00:53.600 --> 00:00:57.011
+The first step is overlap, not containment.
+
+15
+00:00:57.011 --> 00:00:59.550
+A via half over M1 still counts.
+
+16
+00:00:59.800 --> 00:01:03.592
+Sticking out is a different rule: enclosure, not boolean.
+
+17
+00:01:06.600 --> 00:01:11.136
+The golden says count equals one, and the hit shapes are exactly V.
+
+18
+00:01:12.400 --> 00:01:14.656
+Anything else means the deck is wrong.
+
+19
+00:01:17.600 --> 00:01:23.456
+In code: call check boolean, assert count equals one, and the first hit is shape V.
+
+20
+00:01:27.600 --> 00:01:31.776
+Pitfall one: counting enclosure failures as boolean hits.
+
+21
+00:01:32.600 --> 00:01:35.840
+Pitfall two: requiring full containment.
+
+22
+00:01:37.600 --> 00:01:38.715
+Four labs done.
+
+23
+00:01:38.715 --> 00:01:43.696
+Next, run all eight rules and match the golden of three violations.

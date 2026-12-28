@@ -1,0 +1,20 @@
+DECK BOOLEAN RULES - narration script (English)
+Times are when each line starts in the video.
+
+[0:00.80]  Deck boolean rules. A rule deck can say: this via must be in M1 and not in M2.
+[0:07.60]  A rule deck is a list of checks: width, space, enclosure and boolean.
+[0:14.00]  This deck has eight rules, and only one is the boolean rule.
+[0:19.60]  The rule is and not: a via in M1 must not overlap M2.
+[0:25.60]  Keep the via over M1, then remove M2.
+[0:30.60]  Here is the layout. M1 shapes A, B and D, one M2 shape C, and via V.
+[0:36.80]  V sits inside A. It does not overlap C.
+[0:42.60]  Run the checker. V overlaps M1 and misses M2, so it is one hit.
+[0:48.40]  Count equals one, and the hit shape is V.
+[0:53.60]  The first step is overlap, not containment. A via half over M1 still counts.
+[0:59.80]  Sticking out is a different rule: enclosure, not boolean.
+[1:06.60]  The golden says count equals one, and the hit shapes are exactly V.
+[1:12.40]  Anything else means the deck is wrong.
+[1:17.60]  In code: call check boolean, assert count equals one, and the first hit is shape V.
+[1:27.60]  Pitfall one: counting enclosure failures as boolean hits.
+[1:32.60]  Pitfall two: requiring full containment.
+[1:37.60]  Four labs done. Next, run all eight rules and match the golden of three violations.
